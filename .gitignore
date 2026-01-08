@@ -1,0 +1,27 @@
+
+---
+
+# 📁 FINAL `.gitignore`
+
+```gitignore
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# SQLite
+*.db
+
+# Docker
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
